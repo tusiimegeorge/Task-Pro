@@ -201,7 +201,7 @@ Potential features for future versions:
 - Time tracking
 - Calendar view
 
-## 👤 Author
+## 👤 Tusiime George Trevour
 
 Built with modern web technologies and best practices.
 
